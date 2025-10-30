@@ -1,0 +1,7 @@
+{
+  "name": "NarueponApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
