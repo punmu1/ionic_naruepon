@@ -1,2 +1,337 @@
-/* For information on how to create your own theme, please see:
-http://ionicframework.com/docs/theming/ */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root {
+    color-scheme: light;
+}
+.ios .ion-page 
+{
+  --background: #fae7e7;
+}
+.md .ion-page {
+  --background: #f3b6b6;
+}
+:root {
+  
+  --ion-color-primary: #ff0000; 
+  --ion-color-primary-contrast: #c32c2c;
+
+  --ion-color-secondary: #c26829; 
+  --ion-color-secondary-contrast: #d48b15;
+
+  --ion-color-tertiary: #d5981f; 
+  --ion-color-tertiary-contrast: #d6901f;
+
+  --ion-color-success: #2dd55b;
+	--ion-color-success-rgb: 45,213,91;
+	--ion-color-success-contrast: #000000;
+	--ion-color-success-contrast-rgb: 0,0,0;
+	--ion-color-success-shade: #28bb50;
+	--ion-color-success-tint: #42d96b;
+
+	--ion-color-warning: #ffc409;
+	--ion-color-warning-rgb: 255,196,9;
+	--ion-color-warning-contrast: #000000;
+	--ion-color-warning-contrast-rgb: 0,0,0;
+	--ion-color-warning-shade: #e0ac08;
+	--ion-color-warning-tint: #ffca22;
+
+	--ion-color-danger: #c5000f;
+	--ion-color-danger-rgb: 197,0,15;
+	--ion-color-danger-contrast: #ffffff;
+	--ion-color-danger-contrast-rgb: 255,255,255;
+	--ion-color-danger-shade: #ad000d;
+	--ion-color-danger-tint: #cb1a27;
+
+	--ion-color-light: #f6f8fc;
+	--ion-color-light-rgb: 246,248,252;
+	--ion-color-light-contrast: #000000;
+	--ion-color-light-contrast-rgb: 0,0,0;
+	--ion-color-light-shade: #d8dade;
+	--ion-color-light-tint: #f7f9fc;
+
+	--ion-color-medium: #5f5f5f;
+	--ion-color-medium-rgb: 95,95,95;
+	--ion-color-medium-contrast: #ffffff;
+	--ion-color-medium-contrast-rgb: 255,255,255;
+	--ion-color-medium-shade: #545454;
+	--ion-color-medium-tint: #6f6f6f;
+
+	--ion-color-dark: #2f2f2f;
+	--ion-color-dark-rgb: 47,47,47;
+	--ion-color-dark-contrast: #ffffff;
+	--ion-color-dark-contrast-rgb: 255,255,255;
+	--ion-color-dark-shade: #292929;
+	--ion-color-dark-tint: #444444;
+
+  --ion-background-color: #ffffff; 
+  --ion-text-color: #3a3a3a; 
+}
+
+:root, 
+ion-app, 
+ion-content, 
+/* Font */
+body {
+  font-family: "Prompt", sans-serif;
+  background: var(--ion-background-color);
+  color: var(--ion-text-color);
+}
+ion-title,
+ion-label,
+ion-button,
+ion-item,
+ion-input,
+ion-text,
+ion-card,
+ion-list,
+ion-badge,
+ion-select,
+ion-textarea {
+  font-family: "Prompt", "Noto Sans Thai", sans-serif !important;
+}
+
+ion-title {
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  color: #0d2f83ae;
+}
+
+ion-toolbar {
+  --background: var(--ion-color-primary);
+  --color: var(--ion-color-primary-contrast);
+  font-weight: 600;
+}
+ion-toolbar ion-title {
+  font-size: 20px;
+  letter-spacing: 0.5px;
+}
+/* Buttons */
+ion-button {
+  --background: var(--ion-color-primary);
+  --color: #ffffffd3;
+  border-radius: 12px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  transition: transform 0.15s ease, filter 0.3s ease;
+}
+
+ion-button:hover {
+  filter: brightness(1.15);
+  transform: translateY(-2px);
+}
+
+ion-button:active {
+  transform: scale(0.96);
+}
+ion-back-button {
+  color: #ffffffda !important;
+  --color-hover: var(--ion-color-secondary);
+}
+
+/* Searchbar */
+ion-searchbar {
+  --background: #c17c2d;
+  --color: #865757;
+  --placeholder-color: #c7711c;
+  border-radius: 10px;
+  margin: 6px;
+  font-family:  "Prompt", "Noto Sans Thai", sans-serif;
+}
+
+/* List */
+ion-item {
+  --ion-item-background: #f6a05fe7;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+ion-item:hover {
+  transform: scale(1.01);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+/* Book Cover */
+ion-thumbnail img {
+  width: 100px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+
+}
+
+/* Book title / text */
+ion-label h2 {
+  font-size: 1px;  /* <--- ตรงนี้ 1px เล็กเกินไปจนมองไม่เห็นแน่นอนครับ */
+  font-weight: 600;
+  color: #864444;
+}
+
+ion-label p {
+  font-size: 14px;
+  color: #ff0000;
+}
+
+/* Status Badge */
+ion-badge {
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #28bb50;
+}
+
+ion-badge.available {
+  background: #ff0000; /* เขียวเข้มแบบห้องสมุด */
+  color: rgb(182, 41, 41);
+}
+
+ion-badge.borrowed {
+  background: #d22222ed; /* แดงน้ำตาล */
+  color: rgb(255, 191, 0);
+}
+
+/* Book Detail */
+/* ค้นหา class นี้แล้วแก้เป็นแบบนี้ครับ */
+.book-detail {
+  text-align: center;
+  padding: 20px;
+  
+  /* --- เพิ่มบรรทัดพวกนี้เข้าไป --- */
+  display: flex;
+  flex-direction: column; /* เรียงลงมาเป็นแนวตั้ง */
+  align-items: center;    /* จัดแกนขวางให้อยู่กึ่งกลาง (รูปจะมาอยู่ตรงกลาง) */
+  justify-content: center;
+  width: 100%;            /* ให้กว้างเต็มจอ */
+}
+.book-detail h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #e2e0dd;
+  
+}
+
+/* ค้นหา class นี้แล้วแก้เป็นแบบนี้ครับ */
+.book-cover {
+  width: 170px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  margin-bottom: 16px;
+
+  /* --- เพิ่มบรรทัดพวกนี้เข้าไป --- */
+  display: block;       /* เปลี่ยนให้เป็น block element */
+  margin-left: auto;    /* ดันซ้ายอัตโนมัติ */
+  margin-right: auto;   /* ดันขวาอัตโนมัติ (ผลลัพธ์คืออยู่ตรงกลาง) */
+}
+.author,
+.price {
+  color: #bdb070;
+  
+}
+/* --- ส่วน Book Detail (หน้าดูรายละเอียด) --- */
+
+/* 1. กล่องคลุมทั้งหมด */
+.book-detail {
+  display: flex;
+  flex-direction: column; /* เรียงลงแนวตั้ง */
+  align-items: center;    /* จัดรูปและกล่องข้อความให้อยู่กลาง (แกนขวาง) */
+  justify-content: flex-start;
+  text-align: center;     /* สั่งให้ text ข้างในอยู่กลาง */
+  padding: 20px;
+  width: 100%;
+}
+
+/* 2. ชื่อเรื่อง (Title) */
+.book-detail h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #ffffff; /* ปรับสีให้ชัดขึ้นบนพื้นดำ */
+  text-align: center;
+  width: 100%;
+}
+
+/* 3. รูปภาพหน้าปก */
+.book-cover {
+  width: 180px;         /* ขยายขนาดนิดหน่อยให้สวย */
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  margin-bottom: 20px;
+  
+  /* บังคับให้อยู่ตรงกลางแน่นอน */
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 4. จัดการข้อความ ผู้แต่ง, ราคา, สถานะ */
+.author,
+.price,
+.status,       /* สมมติว่าคุณมี class status */
+.book-detail p /* หรือถ้าใช้ tag <p> เฉยๆ ก็จะโดนด้วย */ 
+{
+  color: #6c5f598a;       /* สีเดิมที่คุณตั้งไว้ */
+  font-size: 16px;      /* ขนาดตัวอักษร */
+  margin: 6px 0;        /* ระยะห่างระหว่างบรรทัด */
+  
+  /* หัวใจสำคัญของการจัดกลาง */
+  text-align: left;   /* ให้ข้อความชิดซ้าย */
+  display: block;       
+  width: 100%;
+}
+.book-detail h2
+{
+  color: #71420fa0;       /* สีเดิมที่คุณตั้งไว้ */
+  font-size: 16px;      /* ขนาดตัวอักษร */
+  margin: 6px 0;        /* ระยะห่างระหว่างบรรทัด */
+  
+  /* หัวใจสำคัญของการจัดกลาง */
+  text-align: left;   /* ให้ข้อความชิดซ้าย */
+  display: block;       
+  width: 100%;
+}
+
+/* ถ้าสถานะ 'ว่าง'/ 'ไม่ว่าง' อยากให้สีต่างกัน */
+.status {
+  color: #9af341;
+  font-weight: 500;
+}
+
+/* จัดให้ทุก ion-item ในหน้า Book Detail เรียงลงและอยู่กลาง */
+/*
+  1. ลบ justify-content: center; ใน ion-item ออก
+  2. ตั้งค่า text-align: left; เพื่อให้เนื้อหาทั้งหมดใน item ชิดซ้าย
+  3. ตั้งค่า --padding-start และ --padding-end เป็นค่าเริ่มต้นของ Ionic (หรือค่าที่ต้องการ)
+*/
+.book-detail ion-item {
+  width: 100%;
+  display: flex;
+  /* ลบ justify-content: center; เพื่อให้เนื้อหาไม่ถูกจัดกลาง แต่ให้ชิดซ้ายตามค่าเริ่มต้นของ flex */
+  
+  text-align: left; /* ให้ข้อความใน item ชิดซ้าย */
+  
+  /* ตั้งค่าการเว้นระยะห่างภายใน (ถ้าต้องการให้ชิดขอบซ้าย/ขวามากขึ้น ให้ปรับค่า) */
+  --inner-padding-top: 1px;
+  --inner-padding-bottom: 1px;
+  /* ค่าเริ่มต้นของ Ionic สำหรับการเว้นระยะห่างซ้าย/ขวา */
+  --padding-start: 16px; 
+  --padding-end: 16px; 
+}
+
+/* 1. ion-label ให้แสดงเป็น block 
+  2. ตั้งค่า text-align: left; ให้ชัดเจน
+*/
+.book-detail ion-label {
+  display: block;
+  width: 100%;
+  color: #9af341;
+  text-align: left; /* ให้ข้อความใน label ชิดซ้าย */
+  /* ลบ width: 100%; ออกถ้าไม่จำเป็น เพราะ display: block; ก็ทำให้มันกินพื้นที่ 100% อยู่แล้ว */
+}
+
+

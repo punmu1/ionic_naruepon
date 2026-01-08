@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "เทคโนโลยีเครื่องมือ AI: คู่มือสำหรับการเริ่มต้นใช้งานขั้นพื้นฐาน (PDF)",
+    "author": "JACK PK",
+    "price": "299฿",
+    "available_copies": 3,
+    "cover_url": "https://storage.naiin.com/system/application/bookstore/resource/product/202505/648318/6000111810_front_XXL.jpg"
+  },
+  {
+    "id": 2,
+    "title": "การเขียนโปรแกรมด้วย Golang",
+    "author": "สุพจน์ สง่ากอง, ปิยะ นากสงค์",
+    "price": "217.55฿",
+    "available_copies": 0,
+    "cover_url": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1700072436i/202196573.jpg"
+  },
+  {
+    "id": 3,
+    "title": "คู่มือเขียนโปรแกรมด้วย Python",
+    "author": "JACK PK",
+    "price": "265.5฿",
+    "available_copies": 5,
+    "cover_url": "https://storage.naiin.com/system/application/bookstore/resource/product/202305/580673/1000261490_front_XXL.jpg"
+  },
+  {
+    "id": 4,
+    "title": "One Piece (วันพีซ)",
+    "author": "Eiichiro Oda",
+    "price": "75฿",
+    "available_copies": 80,
+    "cover_url": "https://upload.wikimedia.org/wikipedia/th/a/ab/One_Piece%2C_volume_1_thai_version.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Attack on Titan (ผ่าพิภพไททัน)",
+    "author": "Hajime Isayama",
+    "price": "80฿",
+    "available_copies": 9,
+    "cover_url": "https://upload.wikimedia.org/wikipedia/th/3/32/Attack_on_Titan%2C_volume_1_thai_version.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Demon Slayer (ดาบพิฆาตอสูร)",
+    "author": "Koyoharu Gotouge",
+    "price": "90฿",
+    "available_copies": 14,
+    "cover_url": "https://storage.naiin.com/system/application/bookstore/resource/product/202005/505025/6000039112_front_XXL.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Jujutsu Kaisen (มหาเวทย์ผนึกมาร)",
+    "author": "Gege Akutami",
+    "price": "90฿",
+    "available_copies": 10,
+    "cover_url": "https://upload.wikimedia.org/wikipedia/th/c/c8/Jujutsu_Kaisen%2C_volume_1_thai_version.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Naruto (นารูโตะ นินจาคาถาโอ้โหเฮะ)",
+    "author": "Masashi Kishimoto",
+    "price": "75฿",
+    "available_copies": 19,
+    "cover_url": "https://cdn-local.mebmarket.com/meb/server1/103272/Thumbnail/book_detail_large.gif?3"
+  },
+  {
+    "id": 9,
+    "title": "Tokyo Revengers (โตเกียว รีเวนเจอร์ส)",
+    "author": "Ken Wakui",
+    "price": "85฿",
+    "available_copies": 15,
+    "cover_url": "http://storage.naiin.com/system/application/bookstore/resource/product/202304/577198/6000073679_front_XXL.jpg"
+  },
+  {
+    "id": 10,
+    "title": "My Hero Academia (มายฮีโร่ อคาเดเมีย)",
+    "author": "Kohei Horikoshi",
+    "price": "90฿",
+    "available_copies": 10,
+    "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2d3JLFqHKMQqFtc406M2FaEEOaFaLZajESg&s"
+  }
+]
